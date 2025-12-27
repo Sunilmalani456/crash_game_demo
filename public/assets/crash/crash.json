@@ -1,0 +1,272 @@
+{
+  "frames": {
+    "crash-sprite-0.png": {
+      "frame": {
+        "x": 678,
+        "y": 1103,
+        "w": 177,
+        "h": 158
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 177,
+        "y": 156,
+        "w": 177,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-1.png": {
+      "frame": {
+        "x": 284,
+        "y": 1456,
+        "w": 216,
+        "h": 248
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 178,
+        "y": 100,
+        "w": 216,
+        "h": 248
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-2.png": {
+      "frame": {
+        "x": 1,
+        "y": 1456,
+        "w": 252,
+        "h": 281
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 168,
+        "y": 91,
+        "w": 252,
+        "h": 281
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-3.png": {
+      "frame": {
+        "x": 383,
+        "y": 1103,
+        "w": 323,
+        "h": 293
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 145,
+        "y": 86,
+        "w": 323,
+        "h": 293
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-4.png": {
+      "frame": {
+        "x": 502,
+        "y": 1428,
+        "w": 322,
+        "h": 291
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 128,
+        "y": 94,
+        "w": 322,
+        "h": 291
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-5.png": {
+      "frame": {
+        "x": 1,
+        "y": 1094,
+        "w": 380,
+        "h": 360
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 121,
+        "y": 75,
+        "w": 380,
+        "h": 360
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-6.png": {
+      "frame": {
+        "x": 1,
+        "y": 345,
+        "w": 408,
+        "h": 395
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 107,
+        "y": 46,
+        "w": 408,
+        "h": 395
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-7.png": {
+      "frame": {
+        "x": 424,
+        "y": 1,
+        "w": 420,
+        "h": 390
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 102,
+        "y": 52,
+        "w": 420,
+        "h": 390
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-8.png": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 421,
+        "h": 342
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 78,
+        "y": 91,
+        "w": 421,
+        "h": 342
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-9.png": {
+      "frame": {
+        "x": 1,
+        "y": 742,
+        "w": 399,
+        "h": 350
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 82,
+        "y": 86,
+        "w": 399,
+        "h": 350
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-10.png": {
+      "frame": {
+        "x": 411,
+        "y": 393,
+        "w": 399,
+        "h": 356
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 86,
+        "y": 82,
+        "w": 399,
+        "h": 356
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    },
+    "crash-sprite-11.png": {
+      "frame": {
+        "x": 402,
+        "y": 751,
+        "w": 393,
+        "h": 350
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 92,
+        "y": 82,
+        "w": 393,
+        "h": 350
+      },
+      "sourceSize": {
+        "w": 575,
+        "h": 486
+      }
+    }
+  },
+  "animations": {
+    "crash": [
+      "crash-sprite-0.png",
+      "crash-sprite-1.png",
+      "crash-sprite-2.png",
+      "crash-sprite-3.png",
+      "crash-sprite-4.png",
+      "crash-sprite-5.png",
+      "crash-sprite-6.png",
+      "crash-sprite-7.png",
+      "crash-sprite-8.png",
+      "crash-sprite-9.png",
+      "crash-sprite-10.png",
+      "crash-sprite-11.png"
+    ]
+  },
+  "meta": {
+    "app": "https://www.codeandweb.com/texturepacker",
+    "version": "1.0",
+    "image": "crash.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 845,
+      "h": 1720
+    },
+    "scale": "1",
+    "smartupdate": "$TexturePacker:SmartUpdate:d584316b74c1a8111c7a83e7ef34d26a:19c81b755fd37228746b3711c7c9a373:706d6b071cce518e79ab4273acbc8bd1$"
+  }
+}
